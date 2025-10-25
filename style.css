@@ -1,0 +1,189 @@
+body{
+ 
+   display:flex;
+   flex-direction: column;
+   font-family:sans-serif;
+   }
+
+
+.main{
+    display:flex;
+    flex-direction: row;
+}
+
+
+label{
+    font-size:large;
+    color:darkgreen;
+
+}
+
+input{
+    height:10px;
+    width:100px;
+}
+.aboutMain{
+    display:flex;
+    background-color: rgb(191, 137, 186); 
+    height: auto;
+}
+.aboutMain h2{
+    color: rgb(6, 63, 6);
+}
+.aboutMain p{
+    color:rgb(98, 4, 98)
+}
+.aboutMain ul{
+    color: rgb(97, 16, 97)
+}
+
+
+
+.left{
+    background:  rgb(191, 137, 186); ;
+    float:left;
+    width:60%;
+    height:auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  
+}
+.right{
+    background:  rgb(191, 137, 186); ;
+    border-left:1px groove black;
+    border-width: 10px;
+    float:right;
+    width:40%;
+    min-height:100vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.imgloop{
+    background: white;
+    border:0.5px solid black;
+    height:250px;
+    width:80%;
+}
+.container{
+    margin-top: 30px;
+    background-image: url(images/bg.jpeg);  
+    height:100%;
+    width:60%; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius:12px;
+  
+}
+
+
+.input-group{
+   
+    display:flex;
+    gap:2rem;
+}
+.input-box{
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:1rem;
+    border:solid 1.5px whitesmoke;
+    padding:1.5rem;
+    border-radius:12px;
+}
+.row-wrap{
+    display: flex;
+    flex-direction: row;
+    gap: 0.5em;
+}
+
+.input-box label{
+    color:white;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.input-box input{
+    text-align: center;
+    font-size: 18px;
+    font-weight:600;
+    border:none;
+    outline:none;
+    height:20px;
+    width:5rem;
+    border-bottom: solid 2px black;
+}
+
+.result-box{
+    color:white;
+    text-align: center;
+  
+}
+
+.bmi-range-group{
+    color:white;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    margin-top:1rem;
+    position: relative;
+}
+.bmi-range-group section{
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    
+}
+.bmi-range-group section .bmi-line{
+    width:100%;
+    height:6px;
+}
+.bmi-range-group h4, .bmi-range-group h5,.result-box h2, .result-box h3 {
+    margin:0;
+    line-height: 1.4;
+    padding: 6px 0;
+}
+.underweight .bmi-line{
+   background: blue;
+}
+.normal .bmi-line{
+   background:rgb(11, 220, 11);
+}
+.overweight .bmi-line{
+   background: rgb(240, 240, 6);
+}
+.obese .bmi-line{
+   background: red;
+}
+.bmi-indicator{
+    width:3px;
+    height:1.4rem;
+    background: cyan;
+    position: absolute;
+    top: -14%;
+    left:0%;
+    transition: 300ms;
+}
+.button-grp{
+    display:flex;
+    width:100%;
+    margin-top: 1.5rem;
+  /*  margin-right:1rem;
+    margin: 1rem;*/
+    gap:1rem;
+}
+.button-grp button{
+    width:100%;
+    border:none;
+    padding:0.8rem 0;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor:pointer;
+}
+.button-grp button:active{
+    transform: scale(0.95);
+}

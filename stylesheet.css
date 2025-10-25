@@ -1,0 +1,26 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+              url('images/bg.jpeg') center/cover no-repeat;
+  color: #fff;
+  min-height: 100vh;
+}
+
+.card {
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  border-radius: 12px;
+}
+
+header a {
+  text-decoration: none;
+}
+
+header a:hover {
+  text-decoration: underline;
+}
+
+marquee {
+  font-weight: 600;
+  font-size: 16px;
+}
